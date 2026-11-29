@@ -126,7 +126,7 @@ export const OnboardingScreen: React.FC<{ navigation: any }> = ({ navigation }) 
           <>
             <Text style={[styles.sectionTitle, { color: colors.text }]}>Basic Information (Q1–Q6)</Text>
             <Text style={[styles.qLabel, { color: colors.text }]}>Q1. What is your name? *</Text>
-            <TextInput value={form.name} onChangeText={(v) => setField('name', v)} placeholder="e.g. Aman" placeholderTextColor={colors.textMuted} style={[styles.input, { backgroundColor: colors.card, borderColor: colors.border, color: colors.text }]} />
+            <TextInput value={form.name} onChangeText={(v) => setField('name', v)} placeholder="e.g. Sachin" placeholderTextColor={colors.textMuted} style={[styles.input, { backgroundColor: colors.card, borderColor: colors.border, color: colors.text }]} />
 
             <Text style={[styles.qLabel, { color: colors.text }]}>Q2. What is your age? *</Text>
             <TextInput value={form.age} onChangeText={(v) => setField('age', v)} keyboardType="number-pad" placeholder="e.g. 28" placeholderTextColor={colors.textMuted} style={[styles.input, { backgroundColor: colors.card, borderColor: colors.border, color: colors.text }]} />

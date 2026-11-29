@@ -71,7 +71,7 @@ ASC079,Clear tomato soup (Tamatar ka soup),Clear Tomato Soup | Clear tomato soup
 ASC080,Lentil soup,Lentil Soup | Lentil soup,INDB,100g,31.16623878,9.653425217,3.944583178,11.67877769,2.573950529,40.56832886,2.25929904,4.599881649,lentil soup,serving / bowl,150
 ASC081,Chicken consomme (Clear chicken soup),Chicken consomme (Clear chicken soup),INDB,100g,47.9448204,11.47149181,1.185413957,12.01870346,1.568348885,35.4791069,1.824059248,0.930898607,chicken consomme (clear chicken soup),serving / bowl,150
 ASC082,Cream of tomato soup,Cream of tomato soup,INDB,100g,97.81221771,4.6103158,3.928005934,13.11548424,1.375237942,39.60661697,0.954173863,11.51254368,cream of tomato soup,serving / bowl,150
-ASC083,Cream of green peas soup,Cream of green peas | Cream of green peas soup,INDB,100g,127.8408279,7.126903534,6.750673294,14.78137112,2.950526476,51.01322174,1.484651089,12.79833508,cream of green peas soup,serving / bowl,150
+ASC083,Green peas,Cream of green peas | Cream of green peas soup,INDB,100g,127.8408279,7.126903534,6.750673294,14.78137112,2.950526476,51.01322174,1.484651089,12.79833508,cream of green peas soup,serving / bowl,150
 ASC084,Cream of spinach soup,Cream of spinach soup,INDB,100g,100.5377808,5.214042664,3.446488857,13.30996323,1.740810394,70.76974487,2.100121975,13.69117737,cream of spinach soup,serving / bowl,150
 ASC085,Cream of mixed vegetable soup,Cream of Mixed vegetable soup | Cream of mixed vegetable soup,INDB,100g,59.64580536,6.844812393,4.931180954,9.049255371,2.143377542,65.26049042,1.363438129,10.76793671,cream of mixed vegetable soup,serving / bowl,150
 ASC086,Cream of mushroom soup,Cream of Mushroom soup | Cream of mushroom soup,INDB,100g,117.2778015,6.640302181,3.742418528,15.50072861,1.336176038,70.56117249,1.811760187,1.543874145,cream of mushroom soup,serving / bowl,150
@@ -84,7 +84,7 @@ ASC092,Hot and sour soup,Hot and Sour soup | Hot and sour soup,INDB,100g,31.5139
 ASC093,Talaumein soup,Talaumein soup,INDB,100g,35.62731171,10.12203026,4.171391487,12.78479099,1.93941474,42.33483124,2.226931334,3.419702053,talaumein soup,serving / bowl,150
 ASC094,Cold cucumber soup (Thanda kheere ka soup),Cold cucumber soup | Cold cucumber soup (Thanda kheere ka soup),INDB,100g,48.02956772,2.98764348,4.580854416,1.990923285,0.877503157,99.79180908,0.318450898,2.689900875,cold cucumber soup (thanda kheere ka soup),serving / bowl,150
 ASC095,Cold summer garden soup,Cold summer garden soup,INDB,100g,49.18648148,8.571334839,2.645667791,14.08133507,1.856644988,43.93387604,2.127833843,5.30973959,cold summer garden soup,serving / bowl,150
-ASC096,Chapati/Roti,Chapatis | Chapati/Roti | soya roti ,INDB,100g,202.3111115,5.875,35.64999771,3.561111212,6.31111145,17.21666718,2.277777672,0,chapati/roti,piece,45
+ASC096,Chapati/Roti,Chapatis | Chapati/Roti | soya roti | Whole Wheat Roti | Butter Roti ,INDB,100g,202.3111115,5.875,35.64999771,3.561111212,6.31111145,17.21666718,2.277777672,0,chapati/roti,piece,45
 ASC097,Plain parantha/paratha,Plain Parantha | Plain parantha/paratha,INDB,100g,298.3008423,5.055602074,30.69233513,16.85818481,5.433456898,14.81406212,1.977627635,0,plain parantha/paratha,serving / bowl,150
 ASC098,Potato parantha/paratha (Aloo ka parantha/paratha),Potato Parantha | Potato parantha/paratha (Aloo ka parantha/paratha),INDB,100g,205.0423889,3.697914362,23.92007446,10.22027779,4.175279617,17.38222885,1.523881555,8.542765617,potato parantha/paratha (aloo ka parantha/paratha),serving / bowl,150
 ASC099,Radish parantha/paratha (Mooli ka parantha/paratha),Radish Parantha | Radish parantha/paratha (Mooli ka parantha/paratha),INDB,100g,183.524231,3.297506809,20.54241562,9.52780056,4.324216366,23.74950409,1.390329599,8.436613083,radish parantha/paratha (mooli ka parantha/paratha),serving / bowl,150
@@ -235,7 +235,7 @@ ASC251,Fish tikka,Fish Tikka | Fish tikka,INDB,100g,117.3305283,15.99721813,3.90
 ASC252,Tandoori fish,Tandoori Fish | Tandoori fish,INDB,100g,95.97951508,11.19189358,2.37437129,4.64207077,0.580058873,37.27252579,0.46085608,8.416292191,tandoori fish,serving / bowl,150
 ASC253,"Paneer, apple and pineapple salad","Paneer, Apple and Pineapple Salad | Paneer, apple and pineapple salad",INDB,100g,95.08026886,3.884073734,8.34822464,5.067788601,1.647458792,103.0478363,0.840261877,9.814083099,"paneer, apple and pineapple salad",piece,45
 ASC254,Russian salad,Russian Salad | Russian salad,INDB,100g,114.8276596,4.262938499,6.499463081,7.83668232,2.569731474,34.92331696,1.226982594,15.65807343,russian salad,serving / bowl,150
-ASC255,Pasta salad,Pasta Salad | Pasta salad,INDB,100g,190.3612061,4.153348923,12.69622231,13.91738129,0.955480874,66.74185181,0.814067245,17.97578239,pasta salad,serving / bowl,150
+ASC255,Pasta,Pasta Salad | Pasta salad,INDB,100g,190.3612061,4.153348923,12.69622231,13.91738129,0.955480874,66.74185181,0.814067245,17.97578239,pasta salad,serving / bowl,150
 ASC256,Deviled egg,Devilled Egg | Deviled egg,INDB,100g,98.55766296,4.967010975,2.2294209,7.715618134,1.151486754,36.83950043,1.509233236,11.52970314,deviled egg,serving / bowl,150
 ASC257,Hawain salad,Hawain Salad | Hawain salad,INDB,100g,175.2334442,4.268974781,14.35188198,11.36647797,3.933823109,61.02770615,1.118681192,13.28331184,hawain salad,serving / bowl,150
 ASC258,Mixed pulse and vegetable salad,Mixed Pulse and vegetable salad | Mixed pulse and vegetable salad,INDB,100g,83.11799622,4.73594141,13.96145916,0.836849093,2.961075306,51.62807083,2.126715422,14.01846123,mixed pulse and vegetable salad,serving / bowl,150
@@ -263,7 +263,7 @@ ASC282,Kheer,Rice Kheer | Rice kheer (Chawal ki kheer) | Paneer Kheer | Kheer ,I
 ASC283,Makhana kheer,Makhana Kheer | Makhana kheer,INDB,100g,107.8494186,3.309985399,12.87867928,5.004436493,0.114798464,111.642662,0.281273246,1.820849299,makhana kheer,serving / bowl,150
 ASC285,Vermicelli kheer (Semiya/Seviyan ki kheer),Vermicelli Kheer | Vermicelli kheer (Semiya/Seviyan ki kheer),INDB,100g,120.0692368,3.354676723,15.87435913,4.997086048,0.495508313,104.7973862,0.295074224,1.744729161,vermicelli kheer (semiya/seviyan ki kheer),serving / bowl,150
 ASC286,Semolina kheer (Suji/Rava kheer),Semolina Kheer | Semolina kheer (Suji/Rava kheer),INDB,100g,113.2107925,3.426756382,15.88238144,4.204195023,0.507186592,105.9912186,0.336258739,1.759872437,semolina kheer (suji/rava kheer),serving / bowl,150
-ASC287,Paneer kheer,Paneer Kheer | Paneer kheer,INDB,100g,105.3052521,4.527268887,10.02911663,5.372189045,0.067964621,144.6628113,0.264257669,1.748358488,paneer kheer,serving / bowl,150
+ASC287,Kheer,Paneer Kheer | Paneer kheer,INDB,100g,105.3052521,4.527268887,10.02911663,5.372189045,0.067964621,144.6628113,0.264257669,1.748358488,paneer kheer,serving / bowl,150
 ASC288,Cabbage kheer (Pattagobhi ki kheer),Cabbage Kheer | Cabbage kheer (Pattagobhi ki kheer),INDB,100g,83.50871277,2.870052576,9.729502678,3.797400951,0.511225104,102.7400742,0.237723932,6.821237564,cabbage kheer (pattagobhi ki kheer),serving / bowl,150
 ASC289,Carrot kheer (Gajar ki kheer),Carrot Kheer | Carrot kheer (Gajar ki kheer),INDB,100g,85.34985352,2.805594921,10.09109497,3.852425814,0.734469235,100.1193161,0.277027488,2.571738243,carrot kheer (gajar ki kheer),serving / bowl,150
 ASC290,Cauliflower kheer (Phoolgobhi ki kheer),Cauliflower Kheer | Cauliflower kheer (Phoolgobhi ki kheer),INDB,100g,81.95392609,3.03789854,8.782567978,3.951557636,0.552084208,101.7513275,0.303465813,7.856083393,cauliflower kheer (phoolgobhi ki kheer),serving / bowl,150
@@ -332,7 +332,7 @@ ASC354,Mixed vegetable pakora/pakoda,Mixed Vegetable Pakoras | Mixed vegetable p
 ASC355,Spinach pakora/pakoda (Palak pakoda),Spinach Pakoras | Spinach pakora/pakoda (Palak pakoda),INDB,100g,712.6192017,1.964586377,4.676296234,76.3780899,1.02458632,10.98912525,0.515713155,1.910086751,spinach pakora/pakoda (palak pakoda),serving / bowl,150
 ASC356,Methi pakora/pakoda (Methi ke pakode),Methi Pakoras | Methi pakora/pakoda (Methi ke pakode),INDB,100g,713.2520142,2.06167078,4.683861256,76.39006805,1.183451533,23.07486153,0.688447595,3.673364639,methi pakora/pakoda (methi ke pakode),serving / bowl,150
 ASC357,Egg pakora/pakoda (Ande ke pakode),Egg Pakoras | Egg pakora/pakoda (Ande ke pakode),INDB,100g,710.5067139,2.831543922,4.476509094,75.86315155,0.86097753,9.546935081,0.465818465,0.001163693,egg pakora/pakoda (ande ke pakode),serving / bowl,150
-ASC358,Bread pakora/pakoda,Bread Pakoras | Bread pakora/pakoda ,INDB,100g,710.9881592,2.571321726,8.872590065,74.19755554,1.113674641,19.83345985,0.457173407,0.001145913,bread pakora/pakoda,serving / bowl,150
+ASC358,Bread pakora/pakoda,Bread Pakoras | Bread pakora/pakoda | French Toast ,INDB,100g,710.9881592,2.571321726,8.872590065,74.19755554,1.113674641,19.83345985,0.457173407,0.001145913,bread pakora/pakoda,serving / bowl,150
 ASC359,Paneer pakora/pakoda,Paneer Pakoras | Paneer pakora/pakoda,INDB,100g,718.1218872,3.270359516,5.524870396,76.05168152,0.886896074,43.37611008,0.425427139,0.010823348,paneer pakora/pakoda,serving / bowl,150
 ASC360,Potato bonda (Aloo bonda),Potato Bonda | Potato bonda (Aloo bonda),INDB,100g,632.835022,1.088666439,4.534309387,67.79877472,0.830328107,6.792525291,0.374476522,4.999543667,potato bonda (aloo bonda),serving / bowl,150
 ASC361,Potato samosa (Aloo ka samosa),Samosa - Potato Filling | Potato samosa (Aloo ka samosa),INDB,100g,577.3856812,1.711783648,9.205666542,59.19092941,1.19161427,7.626734257,0.498654246,7.995864391,potato samosa (aloo ka samosa),piece,45
@@ -546,7 +546,7 @@ BFP218,Broccoli chicken ala king,BROCCOLI CHICKEN ALA KING | Broccoli chicken al
 BFP220,Ginger chicken,GINGER CHICKEN | Ginger chicken,INDB,100g,129.1676483,8.244894981,5.59924984,8.240785599,1.213691354,18.40932655,0.964378893,13.01171494,ginger chicken,serving / bowl,150
 BFP221,Chicken sweet and sour,CHICKEN SWEET AND SOUR | Chicken sweet and sour,INDB,100g,445.0939636,6.920297623,2.66603756,47.59152603,0.576773107,21.97565842,0.933335721,6.72795105,chicken sweet and sour,serving / bowl,150
 BFP222,Chicken korma,CHICKEN KORMA | Chicken korma,INDB,100g,147.958374,9.830964088,5.429599762,9.674144745,1.818806767,68.66241455,1.060263038,2.888411045,chicken korma,serving / bowl,150
-BFP223,Bengal fish curry (Bengali machli curry),BENGAL FISH CURRY | Bengal fish curry (Bengali machli curry),INDB,100g,109.4332657,7.263133526,4.419909477,7.026848793,1.926630974,44.43909836,0.8469221,3.024862528,bengal fish curry (bengali machli curry),serving / bowl,150
+BFP223,Bengal fish curry,BENGAL FISH CURRY | Bengal fish curry (Bengali machli curry) | Fish fillet ,INDB,100g,109.4332657,7.263133526,4.419909477,7.026848793,1.926630974,44.43909836,0.8469221,3.024862528,bengal fish curry (bengali machli curry),serving / bowl,150
 BFP226,Fish finger,FISH FINGER | Fish finger,INDB,100g,542.9013062,5.655504227,4.474176407,55.82164764,0.339953572,11.38077927,0.379916131,3.184810162,fish finger,serving / bowl,150
 BFP229,Fish in coconut milk (Nariyal ke doodh ke saath machli),FISH IN COCONUT MILK | Fish in coconut milk (Nariyal ke doodh ke saath machli),INDB,100g,86.20545197,8.659459114,2.730934143,4.43185997,1.515368223,21.94163132,0.914620757,3.290572405,fish in coconut milk (nariyal ke doodh ke saath machli),serving / bowl,150
 BFP230,Prawn curry (with coconut) (Jhinga curry),PRAWN CURRY | Prawn curry (with coconut) (Jhinga curry),INDB,100g,109.5486908,8.543452263,3.103473425,6.929214001,1.564234972,37.24527359,0.958839297,1.300139427,prawn curry (with coconut) (jhinga curry),serving / bowl,150
@@ -865,7 +865,7 @@ OSR080,Garlic chutney/ Garlic,Garlic chutney /poondu chutney | Garlic chutney/Po
 OSR081,Schezwan chutney,Schezwan chutney,INDB,100g,205.1857452,3.325997353,10.79157162,17.72203445,5.722404003,35.46422577,1.958903551,3.482377768,schezwan chutney,tbsp,15
 OSR083,Onion chutney (Pyaaz ki chutney/Vengaya chutney),Vengaya Chutney/ onion chutney | Onion chutney (Pyaaz ki chutney/Vengaya chutney),INDB,100g,143.9380951,2.969444036,13.51984119,8.380476952,4.601819038,28.50412178,1.18614769,5.389380455,onion chutney (pyaaz ki chutney/vengaya chutney),tbsp,15
 OSR085,Dates chutney (Khajoor ki chutney),Dates Chutney | Dates chutney (Khajoor ki chutney),INDB,100g,103.5724411,1.068406582,21.69153214,1.122378111,3.41177845,28.71625328,1.186487079,1.292006135,dates chutney (khajoor ki chutney),tbsp,15
-OSR086,Chicken salad,Chicken salad,INDB,100g,338.1940613,15.3279047,1.302894711,30.25654793,1.995748997,43.19414902,1.232914925,1.992732763,chicken salad,serving / bowl,150
+OSR086,Salad,Chicken salad,INDB,100g,338.1940613,15.3279047,1.302894711,30.25654793,1.995748997,43.19414902,1.232914925,1.992732763,chicken salad,serving / bowl,150
 OSR087,Macaroni,Macaroni salad,INDB,100g,262.1925964,5.015699863,21.62845039,17.78233719,0.555027187,35.69934464,0.773767114,13.75412178,macaroni salad,serving / bowl,150
 OSR088,Cabbage raita (Pattagobhi raita),Cabbage raita | Cabbage raita (Pattagobhi raita),INDB,100g,84.83695984,3.244428158,5.24712038,5.759586334,0.925567508,118.4899521,0.189015716,12.18723011,cabbage raita (pattagobhi raita),tbsp,15
 OSR089,Pomegranate raita (Anaar ka raita),Pomegranate raita | Pomegranate raita (Anaar ka raita),INDB,100g,72.64450836,4.04769516,7.151958466,3.238284111,0.599930704,138.3094482,0.248266891,3.191386461,pomegranate raita (anaar ka raita),tbsp,15
@@ -877,7 +877,7 @@ OSR094,Masala souffle,Masala Soufflé | Masala souffle,INDB,100g,123.5146484,6.3
 OSR095,Chicken and cheese souffle,Chicken and Cheese Souffle | Chicken and cheese souffle,INDB,100g,182.354248,9.068145752,3.466061354,14.73824787,0.256496161,61.70907974,0.63465476,1.227365732,chicken and cheese souffle,serving / bowl,150
 OSR096,Tamarind chutney (Chintapandu pachadi/Puli chutney),Tamarind chutney | Tamarind chutney (Chintapandu pachadi/Puli chutney),INDB,100g,109.1476135,0.877680361,25.06587791,0.483513981,1.648287892,40.29506302,1.946510196,0.807138383,tamarind chutney (chintapandu pachadi/puli chutney),tbsp,15
 OSR097,Pav bhaji masala,Pav bhaji masala,INDB,100g,230.4664001,9.129295349,29.14894295,10.96440506,24.30484581,588.9103394,12.84343624,5.488986492,pav bhaji masala,serving / bowl,150
-OSR098,Green chutney,Green chutney,INDB,100g,79.41742706,5.423238754,10.00816059,1.60462451,5.836636066,112.7441635,4.577754021,30.12515831,green chutney,tbsp,15
+OSR098,Chutney,Green chutney,INDB,100g,79.41742706,5.423238754,10.00816059,1.60462451,5.836636066,112.7441635,4.577754021,30.12515831,green chutney,tbsp,15
 OSR099,Sago khitchdi/khichri (Sabudana khitchdi/khichri),Sabudana-khichdi | Sago khitchdi/khichri (Sabudana khitchdi/khichri),INDB,100g,187.1644745,2.721275806,22.41380119,10.10128021,1.82369566,15.12940788,0.859271824,4.943529129,sago khitchdi/khichri (sabudana khitchdi/khichri),serving / bowl,150
 OSR100,Gram flour chilla/cheela (Besan chilla/cheela),Besan Chilla | Gram flour chilla/cheela (Besan chilla/cheela),INDB,100g,135.9300995,7.80244112,21.02887726,2.852105141,4.250900269,28.38084793,2.186903238,3.320801497,gram flour chilla/cheela (besan chilla/cheela),serving / bowl,150
 OSR101,Vegetable namkeen jave,Vegetable Namkeen Jave | Vegetable namkeen jave,INDB,100g,112.2306061,2.930877924,18.97719955,2.506016016,2.859263182,10.32086182,1.065367937,3.407662392,vegetable namkeen jave,serving / bowl,150
@@ -887,7 +887,7 @@ OSR104,Methi thepla,Methi thepla,INDB,100g,346.1560974,8.98003006,41.3390274,15.
 OSR105,Rice puttu (Ari puttu),Puttu | Rice puttu (Ari puttu),INDB,100g,81.98186493,1.260176182,11.82147121,3.125922441,0.756010532,4.963103771,0.420733154,0,rice puttu (ari puttu),serving / bowl,150
 OSR106,Buckwheat pancake (Khura),Khura (buckwheat pancake) | Buckwheat pancake (Khura),INDB,100g,263.2983093,2.907422304,27.2772541,16.43284988,0.559170008,11.32443714,0.689225852,0.635403037,buckwheat pancake (khura),serving / bowl,150
 OSR107,Quinoa khichdi/khichri,Quinoa khichdi | Quinoa khichdi/khichri,INDB,100g,64.01083374,3.178802013,8.831241608,1.591099739,2.576716423,24.59075928,1.117717981,2.867494106,quinoa khichdi/khichri,serving / bowl,150
-OSR108,Khakhra chaat,Khakhra Chaat | Khakhra chaat,INDB,100g,358.6632996,4.523999691,16.64234352,30.64789963,3.041581869,24.49034309,1.261051059,5.585609913,khakhra chaat,serving / bowl,150
+OSR108,Chaat,Khakhra Chaat | Khakhra chaat,INDB,100g,358.6632996,4.523999691,16.64234352,30.64789963,3.041581869,24.49034309,1.261051059,5.585609913,khakhra chaat,serving / bowl,150
 OSR110,Banana appam,Banana Appam | Banana appam,INDB,100g,469.8054504,1.167886376,20.05764961,42.52759171,0.673870027,13.73826981,0.766319394,1.387860656,banana appam,piece,45
 OSR111,Veg manchurian,Veg Manchurian | Veg manchurian,INDB,100g,585.6408081,0.88936609,6.818906784,61.65210724,1.16109252,16.79223824,0.308635533,7.745536804,veg manchurian,serving / bowl,150
 OSR112,Pav bhaji,Pav bhaji,INDB,100g,96.52545929,2.660388708,11.99301147,4.317642689,1.979596257,24.86014366,0.968600094,13.15947628,pav bhaji,serving / bowl,150
@@ -896,7 +896,7 @@ OSR114,Bhel puri,Bhel puri,INDB,100g,509.8869629,3.517511129,16.46770859,47.9115
 OSR115,Semolina dhokla (Suji/Rava dhokla),Rava dhokla | Semolina dhokla (Suji/Rava dhokla),INDB,100g,194.9146881,5.435585976,30.86497879,5.201395988,5.117662907,31.17440033,2.523783445,3.647085667,semolina dhokla (suji/rava dhokla),serving / bowl,150
 OSR116,Spicy corn chaat,Spicy corn chaat,INDB,100g,479.7990723,4.60701704,11.44692039,46.55184174,2.167873144,17.2763958,0.839716733,2.544129133,spicy corn chaat,serving / bowl,150
 OSR118,Jackfruit fritters (Ponsa mulik/Kathal ka pakora),Jackfruit fritters/ ponsa mulik | Jackfruit fritters (Ponsa mulik/Kathal ka pakora),INDB,100g,597.7876587,2.340938568,24.0022831,54.40557861,1.500725389,24.61859131,1.147696018,1.184479952,jackfruit fritters (ponsa mulik/kathal ka pakora),serving / bowl,150
-OSR119,Chips,Banana chips | Banana chips (Kele ke chips) | chps | Puffled Potato Chips | Aloo chips | Potato chips,INDB,100g,665.6660767,0.366837859,7.32208395,70.4563446,0.648569345,2.008804083,0.188481286,2.365370512,banana chips (kele ke chips),piece,45
+OSR119,Chips,Banana chips | Banana chips (Kele ke chips) | chps | Puffled Potato Chips | Aloo chips | Potato chips | Potato fries ,INDB,100g,665.6660767,0.366837859,7.32208395,70.4563446,0.648569345,2.008804083,0.188481286,2.365370512,banana chips (kele ke chips),piece,45
 OSR120,Wheat cake,Wheat cake,INDB,100g,314.6291809,4.789560318,41.13339615,14.95045853,2.762955904,98.91337585,1.081010222,1.13751173,wheat cake,serving / bowl,150
 OSR121,Mango cheesecake,Mango cheesecake,INDB,100g,152.4585571,2.388442755,20.06123161,7.303961277,1.144851089,55.09508514,0.526462138,14.31216431,mango cheesecake,serving / bowl,150
 OSR122,Carrot cake (Gajar ka cake),Carrot cake | Carrot cake (Gajar ka cake),INDB,100g,255.5870667,5.599839687,35.98424149,10.27002525,2.934562206,156.1007996,1.032991529,3.123981953,carrot cake (gajar ka cake),serving / bowl,150
@@ -1018,7 +1018,7 @@ A513,"ALMOND FLOUR, ALMOND",US-945506,INDB_US_FCT,100g,571,21.43,21.43,50,14.3,2
 H507,ALMOND MILK,US-476436,INDB_US_FCT,100g,17,0.42,0.83,1.25,0.4,42,0.15,0,almond milk,serving / bowl,150
 G539,BALSAMIC VINEGAR,US-503149,INDB_US_FCT,100g,100,0,20,0,0,0,0,0,balsamic vinegar,serving / bowl,150
 B507,BLACK BEANS,US-1862058,INDB_US_FCT,100g,55,3.94,15.8,0.79,5.5,31,1.13,4.7,black beans,serving / bowl,150
-A509,BLACK RICE,US-2106513,INDB_US_FCT,100g,372,11.6,79.1,3.49,4.7,0,1.67,0,black rice,serving / bowl,150
+A509,BLACK_RICE,US-2106513,INDB_US_FCT,100g,372,11.6,79.1,3.49,4.7,0,1.67,0,black rice,serving / bowl,150
 X517,"CAJUN SEASONING, CAJUN",US-627292,INDB_US_FCT,100g,0,0,0,0,0,0,0,0,"cajun seasoning, cajun",serving / bowl,150
 I510,"Candies, gum drops, no sugar or low calorie (sorbitol)",US-169061,INDB_US_FCT,100g,354,0,88.1,0.2,0,0,0,0,"candies, gum drops, no sugar or low calorie (sorbitol)",serving / bowl,150
 G542,"Capers, canned",US-172238,INDB_US_FCT,100g,23,2.36,4.89,0.86,3.2,40,1.67,4.3,"capers, canned",serving / bowl,150
@@ -1048,7 +1048,7 @@ X514,MUSTARD SAUCE,US-461985,INDB_US_FCT,100g,643,3.57,3.57,71.43,0,0,1.29,0,mus
 H508,"Nuts, coconut water (liquid from coconuts)",US-170174,INDB_US_FCT,100g,19,0.72,3.71,0.2,1.1,24,0.29,2.4,"nuts, coconut water (liquid from coconuts)",serving / bowl,150
 T510,"Oil, mustard",US-172337,INDB_US_FCT,100g,884,0,0,100,0,0,0,0,"oil, mustard",serving / bowl,150
 G552,"Orange peel, raw",US-169103,INDB_US_FCT,100g,97,1.5,25,0.2,10.6,161,0.8,136,"orange peel, raw",serving / bowl,150
-G549,Peppers,US-168576 | Black Pepper | Black Pepper Flakes ,INDB_US_FCT,100g,29,0.91,6.5,0.37,2.8,12,0.25,119,"peppers, jalapeno, raw",serving / bowl,150
+G549,Peppers,US-168576 | Black Pepper | Black Pepper Flakes | Peppercorns | Black peppercorns,INDB_US_FCT,100g,29,0.91,6.5,0.37,2.8,12,0.25,119,"peppers, jalapeno, raw",serving / bowl,150
 D507,PITTED BLACK OLIVES,US-395417,INDB_US_FCT,100g,133,0,6.67,13.33,0,0,4.8,0,pitted black olives,serving / bowl,150
 E513,"Raspberries, raw",US-167755,INDB_US_FCT,100g,52,1.2,11.9,0.65,6.5,25,0.69,26.2,"raspberries, raw",serving / bowl,150
 G543,RICE VINEGAR,US-499035,INDB_US_FCT,100g,0,0,0,0,0,0,0,0,rice vinegar,serving / bowl,150
@@ -1098,7 +1098,7 @@ L511,"Cheese, Ricotta",UK-12-176,INDB_UK_FCT,100g,144,9.4,2,11,0,240,0.4,0,"chee
 E511,"Cherries, glace",UK-14-335,INDB_UK_FCT,100g,294,0.4,78.1,0,0,56,0.9,0,"cherries, glace",serving / bowl,150
 E504,"Cherries, West Indian, flesh only",UK-14-069,INDB_UK_FCT,100g,24,0.4,5,0.4,0,11,0.2,1720,"cherries, west indian, flesh only",serving / bowl,150
 N500,"Chicken, whole, corn-fed, raw, meat and skin, weighed with bone",UK-18-304,INDB_UK_FCT,100g,142,12.2,0,10.3,0,5,0.3,0,"chicken, whole, corn-fed, raw, meat and skin, weighed with bone",serving / bowl,150
-G516,Chilli powder | Red Chilli Flakes,UK-13-873,INDB_UK_FCT,100g,0,13.5,0,14.3,34.8,330,17.3,1,chilli powder,serving / bowl,150
+G516,Chilli powder | Red Chilli Flakes | red chillies | red chilli powder ,UK-13-873 | chili ,INDB_UK_FCT,100g,0,13.5,0,14.3,34.8,330,17.3,1,chilli powder,serving / bowl,150
 G517,Chilli sauce,UK-17-719,INDB_UK_FCT,100g,40,1.3,7.3,0.8,2.2,17,2.8,8,chilli sauce,tbsp,15
 I509,"Chocolate, plain",UK-17-491,INDB_UK_FCT,100g,510,5,63.5,28,0,33,2.3,0,"chocolate, plain",serving / bowl,150
 G518,"Cinnamon, ground",UK-13-874,INDB_UK_FCT,100g,0,4,0,1.2,53.1,1002,8.32,4,"cinnamon, ground",serving / bowl,150
@@ -1132,7 +1132,7 @@ V508,"Fruit juice drink/squash, undiluted",UK-17-738,INDB_UK_FCT,100g,34,0.1,8.9
 G523,Garam masala,UK-13-829,INDB_UK_FCT,100g,379,15.6,45.2,15.1,0,760,32.6,0,garam masala,serving / bowl,150
 G524,Garlic powder,UK-13-830,INDB_UK_FCT,100g,246,18.7,42.7,1.2,0,65,3.9,0,garlic powder,serving / bowl,150
 K504,Gelatine,UK-17-360,INDB_UK_FCT,100g,338,84.4,0,0,0,250,2.1,0,gelatine,serving / bowl,150
-T506,"Ghee, butter",UK-17-640 | ghee dallop,INDB_UK_FCT,100g,878,0.1,0,97.6,0,1,0,0,"ghee, butter",serving / bowl,150
+T506,"Ghee, butter",UK-17-640 | ghee dallop | butter dallop ,INDB_UK_FCT,100g,878,0.1,0,97.6,0,1,0,0,"ghee, butter",serving / bowl,150
 D505,"Gherkins, pickled, drained",UK-13-246,INDB_UK_FCT,100g,14,0.9,2.6,0.1,1.5,20,0.7,1,"gherkins, pickled, drained",tbsp,15
 G554,"Ginger, ground",UK-13-832,INDB_UK_FCT,100g,284,7.4,60,3.3,14.1,97,46.8,0,"ginger, ground",serving / bowl,150
 O501,Ham,UK-19-496,INDB_UK_FCT,100g,107,18.4,1,3.3,0.1,7,0.7,0,ham,serving / bowl,150
@@ -1197,7 +1197,7 @@ I505,"Syrup, corn, dark",UK-17-064,INDB_UK_FCT,100g,282,0,76.6,0,0,18,0.4,0,"syr
 V510,"Tea, black, infusion, average",UK-17-165,INDB_UK_FCT,100g,0,0.1,0,0,0,0,0,0,"tea, black, infusion, average",serving / bowl,150
 V511,"Tea, green, infusion",UK-17-171,INDB_UK_FCT,100g,0,0.1,0,0,0,2,0.1,3,"tea, green, infusion",serving / bowl,150
 G531,"Thyme, dried, ground",UK-13-883,INDB_UK_FCT,100g,276,9.1,45.3,7.4,37,1890,123.6,50,"thyme, dried, ground",serving / bowl,150
-B506,"Tofu, soya bean, steamed",UK-13-570,INDB_UK_FCT,100g,73,8.1,0.7,4.2,0,0,1.2,0,"tofu, soya bean, steamed",serving / bowl,150
+B506,"Paneer Tikka",UK-13-570 | Paneer tikka | tofu | tofu skewer ,INDB_UK_FCT,100g,73,8.1,0.7,4.2,0,0,1.2,0,"tofu, soya bean, steamed",serving / bowl,150
 X503,Tomato ketchup,UK-17-709,INDB_UK_FCT,100g,115,1.6,28.6,0.1,0.9,13,0.3,2,tomato ketchup,serving / bowl,150
 X504,Tomato puree,UK-13-531,INDB_UK_FCT,100g,67,4.4,12.9,0.2,4.7,45,1.45,43,tomato puree,serving / bowl,150
 X505,"Tomato sauce, homemade",UK-50-1173,INDB_UK_FCT,100g,89,2.2,8.6,5.5,0,19,0.6,8,"tomato sauce, homemade",tbsp,15
@@ -1220,10 +1220,10 @@ REF_CILANTRO,"Coriander leaves, fresh",chopped cilantro | cilantro | coriander |
 REF_POMEGRANATE,"Pomegranate arils, raw",pomegranate arils | pomegranate | anar,ICMR_NIN_IFCT_REF,100g,83,1.67,18.7,1.17,4,10,0.3,10.2,,tbsp,11
 REF_CASHEW,"Cashew nuts, roasted",chopped cashew | cashew | cashews | kaju,ICMR_NIN_IFCT_REF,100g,553,18.22,30.19,43.85,3.3,37,6.68,0.5,,tbsp,14
 REF_LETTUCE,"Lettuce, raw",lettuce | green lettuce,USDA_FDC_REF,100g,15,1.36,2.87,0.15,1.3,36,0.86,9.2,,leaf,10
-REF_CHEESE,"Cheese, cheddar/processed",cheese | cheddar cheese | melted cheese,USDA_FDC_REF,100g,403,24.9,1.28,33.14,0,721,0.68,0,,slice,28
+REF_CHEESE,"Cheese",cheese | cheddar cheese | melted cheese,USDA_FDC_REF,100g,403,24.9,1.28,33.14,0,721,0.68,0,,slice,28
 REF_POHA,"Poha, cooked",poha | kanda poha | flattened rice | beaten rice,INDB_SUPPLEMENT_REF,100g,158,3.2,29.5,3.1,1.8,22,4.5,6.2,,serving / bowl,150
 REF_CHANA_MASALA,Chana masala (chickpea curry),chana masala | chana masla | chole | chole masala | chickpea curry | kabuli chana curry,INDB_SUPPLEMENT_REF,100g,164,6.8,22.4,5.4,5.3,49,2.9,4.2,,serving / bowl,150
-REF_VADA_PAV,Vada Pav,vada pav | wada pav | batata vada pav | bombay burger,INDB_SUPPLEMENT_REF,100g,248,5.8,34.5,9.6,2.6,28,1.6,4.5,,piece,120
+REF_VADA_PAV,Vada Pav,vada pav | wada pav | batata vada pav ,INDB_SUPPLEMENT_REF,100g,248,5.8,34.5,9.6,2.6,28,1.6,4.5,,piece,120
 REF_DONUT,Donut,donut | doughnuts | doughnut | glazed donut,INDB_SUPPLEMENT_REF,100g,452,5,51,25,1.7,43,1.9,0.4,donut,piece,55
 REF_MOMO_VEG_STEAM,Steamed Veg Momos,steamed veg momos | veg momos | vegetable momos | dumplings veg,INDB_SUPPLEMENT_REF,100g,145,4.2,26.5,2.2,2.1,28,1.2,3.5,steamed veg momos,piece,25
 REF_MOMO_CHICKEN_STEAM,Steamed Chicken Momos,steamed chicken momos | chicken momos | non veg momos,INDB_SUPPLEMENT_REF,100g,162,9.8,20.5,4.4,1.2,22,1.1,2,steamed chicken momos,piece,25
@@ -1237,5 +1237,5 @@ REF_CUCUMBER,Cucumber,cucumber slices | cucumber slice | cucumber | kheera | kak
 REF_DILL_LEAVES,Dill Leaves (Soya),dill leaves | soya | suva | sowa | dill greens,ICMR_NIN_IFCT_REF,100g,43,3.5,7,1.1,2.1,208,17.4,85,dill leaves (soya),bunch,50
 REF_TOMATO,Tomato,tomato slices | tomato slice | tomato | tomatoes | tamatar,ICMR_NIN_IFCT_REF,100g,20,0.9,3.9,0.2,1.8,10,0.4,27,tomato,slice,15
 REF_KOZHUKATTA,Kozhukatta (Modak),kozhukatta | kozhukattai | modak | ukadiche modak | sweet rice dumpling,INDB_SUPPLEMENT_REF,100g,215,2.8,37.5,6.2,2.1,24,1.4,0.2,kozhukatta (modak),piece,45
-REF_CHILLI_POTATO,Chilli Potato,chilli potato | chili potato | honey chilli potato | crispy chilli potato | indo chinese chilli potato,INDB_SUPPLEMENT_REF,100g,218,2.8,29.5,9.8,2.4,24,0.9,14.5,chilli potato,serving / bowl,150
+REF_CHILLI_POTATO,Chilli Potato,chilli potato | chilli potato | honey chilli potato | crispy chilli potato | indo chinese chilli potato,INDB_SUPPLEMENT_REF,100g,218,2.8,29.5,9.8,2.4,24,0.9,14.5,chilli potato,serving / bowl,150
 REF_THEKUA,Thekua,thekua | khajuria | thikari | chhath thekua | sweet wheat cookie,INDB_SUPPLEMENT_REF,100g,412,6.2,61.5,16,2.8,42,2.2,0.5,thekua,piece,35
